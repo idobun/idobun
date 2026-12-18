@@ -26,6 +26,7 @@ In addition, I have hands-on experience in technical support and networking — 
 
 - **[systems-programming-lab](https://github.com/idobun/systems-programming-lab)** — Course assignments and final project (a complete two-pass assembler in C) from the Systems Programming Laboratory course.
 - **[data-structures-algorithms](https://github.com/idobun/data-structures-algorithms)** — Assignments from the Data Structures and Introduction to Algorithms course, in Java.
+- **[computer-organization](https://github.com/idobun/computer-organization)** — Assignments from the Computer Organization course, in MIPS assembly.
 
 ## 📈 GitHub Statistics
 

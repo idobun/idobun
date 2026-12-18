@@ -2,9 +2,14 @@
 
 ## About Me
 
-I'm a Computer Science student at the Open University of Israel, passionate about software development, algorithms, and embedded systems.
+I'm a Computer Science student at the Open University of Israel, focused on software development, algorithms, and embedded systems. I enjoy building things from the ground up — my flagship project is a complete two-pass assembler written from scratch in C, with macro preprocessing, a symbol table, and machine-code output.
 
-In addition, I have hands-on experience in technical support and networking — troubleshooting computers, routers, and devices, including end-to-end network configuration from scratch.
+Alongside my studies, I bring hands-on experience in technical support and networking from Asus Computers — troubleshooting computers, routers, and devices, including end-to-end network configuration from scratch. That background taught me to debug methodically and own problems end to end.
+
+- 🎓 B.Sc. Computer Science (in progress), Open University of Israel — expected 2029
+- 🔭 Currently studying systems programming, data structures & algorithms, and computer organization (MIPS assembly)
+- 💼 Looking for a student software role — available 3+ days a week alongside my studies
+- 📍 Beer Sheva, Israel · open to relocating
 
 ## 📂 Featured Projects
 

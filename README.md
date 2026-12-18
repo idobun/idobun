@@ -1,34 +1,44 @@
-# היי, קוראים לי עידו נבו בונקר! 👋
+## Hi there 👋
 
-סטודנט לתואר ראשון במדעי המחשב באוניברסיטה הפתוחה.
+## About Me
 
-### 📂 פרויקטים ומטלות
+I'm a Computer Science student at the Open University of Israel, passionate about software development, algorithms, and embedded systems.
 
-- **[systems-programming-lab](https://github.com/idobun/systems-programming-lab)** — מטלות ופרויקט סיום (אסמבלר דו־שלבי) מהקורס מעבדה בתכנות מערכות, ב־C.
-- **[data-structures-algorithms](https://github.com/idobun/data-structures-algorithms)** — מטלות מהקורס מבני נתונים ומבוא לאלגוריתמים, ב־Java.
+In addition, I have hands-on experience in technical support and networking — troubleshooting computers, routers, and devices, including end-to-end network configuration from scratch.
 
-### 📊 GitHub Statistics
+| Python | Java | C | C++ | C# |
+|---|---|---|---|---|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="Python"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="48" height="48" alt="Java"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="48" height="48" alt="C"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="48" height="48" alt="C#"/> |
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=idobun&show_icons=true&theme=radical)
+| JavaScript | TypeScript | Assembly | SQL | MATLAB |
+|---|---|---|---|---|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript"/> |  | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="48" height="48" alt="SQL"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" width="48" height="48" alt="MATLAB"/> |
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=idobun&layout=compact&theme=radical)
+| Spring Boot | Node.js | React | Docker | Kubernetes |
+|---|---|---|---|---|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="48" height="48" alt="Spring Boot"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="48" height="48" alt="React"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="48" height="48" alt="Docker"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="48" height="48" alt="Kubernetes"/> |
 
----
+| Git | Linux | CSS | Figma |
+|---|---|---|---|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" height="48" alt="Linux"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="48" height="48" alt="Figma"/> |
 
-### 💻 LeetCode Stats
+## 📂 Featured Projects
+
+- **[systems-programming-lab](https://github.com/idobun/systems-programming-lab)** — Course assignments and final project (a complete two-pass assembler in C) from the Systems Programming Laboratory course.
+- **[data-structures-algorithms](https://github.com/idobun/data-structures-algorithms)** — Assignments from the Data Structures and Introduction to Algorithms course, in Java.
+
+## 📈 GitHub Statistics
+
+![Ido's GitHub Stats](https://github-readme-stats.vercel.app/api?username=idobun&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=idobun&layout=compact)
+
+## Links
 
 [![LeetCode Stats](https://leetcode-stats-six.vercel.app/api?username=Ido_Nevo_Bunker&theme=light)](https://leetcode.com/Ido_Nevo_Bunker)
 
----
+[LinkedIn](https://www.linkedin.com/in/ido-nevo-584981343)
 
-### 🛠️ קצת עליי
+## Contact Me 📫
 
-- 🎓 סטודנט למדעי המחשב באוניברסיטה הפתוחה
-- 💻 עובד בעיקר עם C, Java, JavaScript/TypeScript, Node.js ו־Spring Boot
-- 🌐 מתעניין ומתמחה ברשתות ותשתיות תקשורת (ניתוב, הגדרות וכיול ראוטרים מאפס)
-- 🚀 מתרגל תכנות תחרותי ומכין את עצמי לראיונות טכניים
-
-### 🔗 לינקים וליצירת קשר
-
-- [LinkedIn](https://linkedin.com/in/ido-nevo-584981343)
-- 📧 המייל שלי: inevo419@gmail.com
+[inevo419@gmail.com](mailto:inevo419@gmail.com)

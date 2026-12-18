@@ -6,6 +6,14 @@ I'm a Computer Science student at the Open University of Israel, passionate abou
 
 In addition, I have hands-on experience in technical support and networking — troubleshooting computers, routers, and devices, including end-to-end network configuration from scratch.
 
+## 📂 Featured Projects
+
+- **[systems-programming-lab](https://github.com/idobun/systems-programming-lab)** — Course assignments and final project (a complete two-pass assembler in C) from the Systems Programming Laboratory course.
+- **[data-structures-algorithms](https://github.com/idobun/data-structures-algorithms)** — Assignments from the Data Structures and Introduction to Algorithms course, in Java.
+- **[computer-organization](https://github.com/idobun/computer-organization)** — Assignments from the Computer Organization course, in MIPS assembly.
+
+## 🛠️ Languages & Tools
+
 | Python | Java | C | C++ | C# |
 |---|---|---|---|---|
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="48" height="48" alt="Python"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="48" height="48" alt="Java"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="48" height="48" alt="C"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="48" height="48" alt="C#"/> |
@@ -21,12 +29,6 @@ In addition, I have hands-on experience in technical support and networking — 
 | Git | Linux | CSS | Figma |
 |---|---|---|---|
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="48" height="48" alt="Git"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="48" height="48" alt="Linux"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="48" height="48" alt="CSS"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" width="48" height="48" alt="Figma"/> |
-
-## 📂 Featured Projects
-
-- **[systems-programming-lab](https://github.com/idobun/systems-programming-lab)** — Course assignments and final project (a complete two-pass assembler in C) from the Systems Programming Laboratory course.
-- **[data-structures-algorithms](https://github.com/idobun/data-structures-algorithms)** — Assignments from the Data Structures and Introduction to Algorithms course, in Java.
-- **[computer-organization](https://github.com/idobun/computer-organization)** — Assignments from the Computer Organization course, in MIPS assembly.
 
 ## 📈 GitHub Statistics
 

@@ -35,6 +35,12 @@ Here are some of my public repositories:
 - **Tech Stack:** MIPS Assembly.
 - **Features:** Low-level programming, memory management, system calls.
 
+### 🗄️ [Database Systems](https://github.com/idobun/database-systems)
+
+- **Description:** Assignments from the Database Systems course, including a PostgreSQL database for a food-stand ordering system with schema design, constraints, and a trigger that maintains order totals.
+- **Tech Stack:** PostgreSQL, SQL, PL/pgSQL.
+- **Features:** Schema design, triggers, complex queries with nested subqueries and aggregation.
+
 ## 🛠️ Languages & Tools
 
 | Python | Java | C | C++ | C# |

@@ -47,9 +47,9 @@ Alongside my studies, I bring hands-on experience in technical support and netwo
 
 [![LeetCode Stats](https://leetcode-stats-six.vercel.app/api?username=Ido_Nevo_Bunker&theme=light)](https://leetcode.com/Ido_Nevo_Bunker)
 
-[LinkedIn](https://www.linkedin.com/in/ido-nevo-584981343)
+## 💬 Let's Connect!
 
-## Contact Me 📫
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:inevo419@gmail.com)
 
-[inevo419@gmail.com](mailto:inevo419@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ido-nevo-584981343)
 

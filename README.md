@@ -1,4 +1,6 @@
-## Hi there 👋
+## 👋 Hi!
+
+Welcome to my GitHub profile! I'm a Computer Science student and aspiring software developer with a focus on low-level and embedded systems. I love building things from scratch, experimenting with new technologies, and sharing what I learn along the way.
 
 ## About Me
 

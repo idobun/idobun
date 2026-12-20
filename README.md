@@ -13,11 +13,27 @@ Alongside my studies, I bring hands-on experience in technical support and netwo
 - 💼 Looking for a student software role — available 3+ days a week alongside my studies
 - 📍 Beer Sheva, Israel · open to relocating
 
-## 📂 Featured Projects
+## 🚀 My Projects
 
-- **[systems-programming-lab](https://github.com/idobun/systems-programming-lab)** — Course assignments and final project (a complete two-pass assembler in C) from the Systems Programming Laboratory course.
-- **[data-structures-algorithms](https://github.com/idobun/data-structures-algorithms)** — Assignments from the Data Structures and Introduction to Algorithms course, in Java.
-- **[computer-organization](https://github.com/idobun/computer-organization)** — Assignments from the Computer Organization course, in MIPS assembly.
+Here are some of my public repositories:
+
+### ⚙️ [Two-Pass Assembler](https://github.com/idobun/systems-programming-lab)
+
+- **Description:** My flagship project — a complete two-pass assembler built from scratch as the final project of the Systems Programming Laboratory course. It translates assembly source code into machine code through macro preprocessing, a first pass that builds the symbol table, and a second pass that generates the output files.
+- **Tech Stack:** C, Makefile, Linux.
+- **Features:** Macro preprocessing, symbol table, machine-code generation, error detection and reporting.
+
+### 📊 [Data Structures & Algorithms](https://github.com/idobun/data-structures-algorithms)
+
+- **Description:** Assignments from the Data Structures and Introduction to Algorithms course, including a maximum-subarray solver comparing divide & conquer against Kadane's algorithm with benchmarking.
+- **Tech Stack:** Java.
+- **Features:** Algorithm design, complexity analysis, performance benchmarking.
+
+### 🖥️ [Computer Organization](https://github.com/idobun/computer-organization)
+
+- **Description:** Assignments from the Computer Organization course, written in MIPS assembly — including string processing and a linked list of student grades with average calculation.
+- **Tech Stack:** MIPS Assembly.
+- **Features:** Low-level programming, memory management, system calls.
 
 ## 🛠️ Languages & Tools
 
